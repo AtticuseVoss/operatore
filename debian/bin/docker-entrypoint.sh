@@ -138,6 +138,4 @@ install
 
 echo -e "$deprecation_message"
 
-echo -e "$deprecation_message"
-
 exec /usr/bin/supervisord -n
